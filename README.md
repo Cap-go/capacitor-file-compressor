@@ -125,8 +125,6 @@ const result = await FileCompressor.compressImage({
 
 Note: EXIF metadata is removed during compression on all platforms.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -137,6 +135,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-ffmpeg`](https://github.com/Cap-go/capacitor-ffmpeg) ([docs](https://capgo.app/docs/plugins/ffmpeg/)) — Need more than Client-side image format conversion & compression (JPEG, PNG, WebP, HEIF)? `@capgo/capacitor-ffmpeg` includes this plus Video re-encoding/transcoding (`reencodeVideo`) and FFmpeg pipeline processing.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
